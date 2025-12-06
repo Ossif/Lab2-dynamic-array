@@ -1,0 +1,5 @@
+if(EXISTS "D:/_Study/Algorithms/Lab2/out/build/x64-debug/Lab2/ArrayTests[1]_tests.cmake")
+  include("D:/_Study/Algorithms/Lab2/out/build/x64-debug/Lab2/ArrayTests[1]_tests.cmake")
+else()
+  add_test(ArrayTests_NOT_BUILT ArrayTests_NOT_BUILT)
+endif()

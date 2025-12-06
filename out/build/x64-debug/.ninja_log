@@ -1,0 +1,18 @@
+# ninja log v6
+12	2361	7867161812764376	Lab2/CMakeFiles/Lab2.dir/Lab2.cpp.obj	25d494402313d46c
+55	3998	7867168775166883	Lab2/CMakeFiles/ArrayTests.dir/tests/ArrayTests.cpp.obj	7ff750c8f71aa29c
+2364	5326	7867161836252526	Lab2/Lab2.exe	d408012c9bc782fd
+45	2212	7867168775065959	_deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.obj	59b453e143ef27a4
+30	4883	7867168774918580	_deps/googletest-build/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.obj	4ff0a3a2c3e1755a
+4883	5438	7867168823470176	lib/gtest.lib	150030defaad6352
+5439	5547	7867168829020260	lib/gtest_main.lib	abda308636ced15c
+36	2169	7867172688333282	_deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.obj	594c714d43f7545f
+47	3609	7867172688411625	Lab2/CMakeFiles/ArrayTests.dir/tests/ArrayTests.cpp.obj	127e3693711795b3
+25	4653	7867172688221737	_deps/googletest-build/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.obj	a07bc7b2b2e3780a
+4653	5592	7867172734511963	lib/gtest.lib	150030defaad6352
+5593	5714	7867172743895316	lib/gtest_main.lib	abda308636ced15c
+5715	7398	7867172761851386	Lab2/ArrayTests.exe	95eba142e6b60799
+5715	7398	7867172761851386	Lab2/ArrayTests[1]_tests.cmake	95eba142e6b60799
+5715	7398	7867172761851386	D:/_Study/Algorithms/Lab2/out/build/x64-debug/Lab2/ArrayTests[1]_tests.cmake	95eba142e6b60799
+18	1563	7867173400190196	Lab2/CMakeFiles/Lab2.dir/Lab2.cpp.obj	7530e08c93bc552d
+1564	2063	7867173415639765	Lab2/Lab2.exe	d408012c9bc782fd
